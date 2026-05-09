@@ -1,14 +1,15 @@
 <h1 align="center">Hi 👋, I'm Shubham Dawkhar</h1>
-<h3 align="center">A passionate frontend developer from India.</h3>
+<h3 align="center">Senior Software Engineer • Full-Stack Developer from India</h3>
 
-- 🔭 I’m currently working with **Softpixel Solutions**
+### 👨‍💻 About Me
 
-- 🌱 I’m currently exploring **JavaScript Algorithms and Data Structures Masterclass on Udemy**
-
-- 💬 Ask me about **Javascript, ReactJs, Redux, NextJs, GatsbyJs, NodeJs, Php, Mysql, MongoDB**
-
-- 📫 How to reach me **99sdawkhar@gmail.com**
-
+- 🚀 Senior Software Engineer with **6+ years** of experience building production web applications
+- 🏗️ I architect and build **full-stack platforms** end-to-end — from frontend systems to backend services
+- 🤖 Currently working on **AI-powered products**, including agentic workflows and human-in-the-loop systems
+- 🧩 Experienced in designing **micro-frontend (MFE) architectures** and embeddable widgets for partner integrations
+- 🌱 Always exploring new tools — recently into **LangGraph**, agentic AI patterns, and scalable system design
+- 💬 Ask me about **React, Next.js, Node.js, FastAPI, TypeScript, MFEs, or full-stack architecture**
+- 📫 Reach me at **99sdawkhar@gmail.com**
 - 📄 Know about my experiences <a href="https://drive.google.com/file/d/1ZRPpODTl6Bk-QyMFQd-vqDbK00lnU153/view?usp=sharing" title="Opens in a new tab" target="blank">here</a>.
 
 <h3 align="left">Connect with me:</h3>

@@ -10,7 +10,7 @@ These days that means a mix of frontend architecture, backend services in Node.j
 I enjoy working across the whole stack and figuring things out as I go. Happy to chat about React, Next.js, Node.js, Python, LangGraph, micro-frontends, or anything in between.
 
 - 📫 Reach me at 99sdawkhar@gmail.com
-- 📄 Resume: <a href="https://99sdawkhar.github.io/resume/" target="blank" rel="noreferrer">here</a>
+- 📄 Resume: <a href="https://99sdawkhar.github.io/resume/" target="_blank" rel="noreferrer">here</a>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">

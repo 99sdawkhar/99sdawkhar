@@ -10,7 +10,7 @@
 - 🌱 Always exploring new tools — recently into **LangGraph**, agentic AI patterns, and scalable system design
 - 💬 Ask me about **React, Next.js, Node.js, FastAPI, TypeScript, MFEs, or full-stack architecture**
 - 📫 Reach me at **99sdawkhar@gmail.com**
-- 📄 Know about my experiences <a href="https://drive.google.com/file/d/1ZRPpODTl6Bk-QyMFQd-vqDbK00lnU153/view?usp=sharing" title="Opens in a new tab" target="blank">here</a>.
+- 📄 Know about my experiences <a href="[https://drive.google.com/file/d/1ZRPpODTl6Bk-QyMFQd-vqDbK00lnU153/view?usp=sharing](https://99sdawkhar.github.io/resume/)" title="Opens in a new tab" target="blank">here</a>.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
